@@ -21,9 +21,7 @@ I'm a software engineer with 4.5+ years of commercial experience, mostly on the 
 
 Most of my work sits below the UI: PostgreSQL schemas and query plans, background jobs that are safe to retry, versioned APIs for web, mobile and TV clients, and integrations with payment providers and partner systems. Rails is my main tool, but not my only one. When a project needed PostGIS, TimescaleDB, SOAP or headless Chrome, I learned it and shipped with it.
 
-## Selected work
-
-Commercial projects, described without client names.
+## Recent projects
 
 | Product | What I did |
 | :-- | :-- |

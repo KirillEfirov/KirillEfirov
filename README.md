@@ -17,7 +17,7 @@
 
 ## About
 
-I'm a software engineer with 4.5+ years of commercial experience, mostly on the backend with Ruby on Rails. I've worked on production products in geospatial, logistics, hospitality, live events, HR and media, and built one of them from scratch as the only developer, from the data model to the AWS deployment.
+I'm a software engineer with 5+ years of commercial experience, mostly on the backend with Ruby on Rails. I've worked on production products in geospatial, logistics, hospitality, live events, HR and media, and built one of them from scratch as the only developer, from the data model to the AWS deployment.
 
 Most of my work sits below the UI: PostgreSQL schemas and query plans, background jobs that are safe to retry, versioned APIs for web, mobile and TV clients, and integrations with payment providers and partner systems. Rails is my main tool, but not my only one. When a project needed PostGIS, TimescaleDB, SOAP or headless Chrome, I learned it and shipped with it.
 
